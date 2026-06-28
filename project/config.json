@@ -1,0 +1,12 @@
+{
+  "category": "Software-development companies",
+  "city": "Dubai",
+  "country": "United Arab Emirates",
+  "country_code": "AE",
+  "_comment": "Drives both collectors. Change category/city/country_code to retarget the pipeline. OSM bbox is the Dubai emirate; replace for another market.",
+  "osm_bbox": "24.75,54.85,25.45,55.65",
+  "request_delay_seconds": 1.5,
+  "user_agent": "dubai-software-dataset/1.0 (contact: muhammadharis3111@gmail.com)",
+  "min_records_expected": 100,
+  "source_health_min_phone_coverage": 0.05
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "source": "OpenStreetMap (Overpass API)",
+    "record_count": 75,
+    "field_coverage": {
+      "business_name": 1.0,
+      "phone": 0.427,
+      "website": 0.52,
+      "email": 0.307
+    },
+    "reliability_score": 63.8,
+    "health_flag": "OK"
+  },
+  {
+    "source": "Yellow Pages UAE",
+    "record_count": 139,
+    "field_coverage": {
+      "business_name": 1.0,
+      "phone": 1.0,
+      "website": 0.0,
+      "email": 0.0
+    },
+    "reliability_score": 70.0,
+    "health_flag": "OK"
+  }
+]

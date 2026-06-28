@@ -1,0 +1,31 @@
+{
+  "category": "Software-development companies",
+  "city": "Dubai",
+  "country": "United Arab Emirates",
+  "total_collected_raw": 214,
+  "unique_businesses_after_merge": 162,
+  "valid_records": 129,
+  "rejected_records": 33,
+  "duplicate_records_merged": 1,
+  "pct_with_website": 22.8,
+  "pct_with_phone": 71.0,
+  "pct_with_email": 13.6,
+  "pct_confirmed_multi_source": 0.0,
+  "average_quality_score": 42.9,
+  "contact_method_distribution": {
+    "Multiple methods": 32,
+    "Website contact form": 6,
+    "Email": 1,
+    "Phone": 90,
+    "No reliable contact method": 33
+  },
+  "records_per_source_raw": {
+    "OpenStreetMap (Overpass API)": 75,
+    "Yellow Pages UAE": 139
+  },
+  "main_data_quality_problems": [
+    "Email coverage low (most directory listings omit email).",
+    "Website coverage low for one source.",
+    "1 duplicate records merged across sources."
+  ]
+}
